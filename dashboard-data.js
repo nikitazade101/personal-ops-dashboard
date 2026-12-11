@@ -56,7 +56,7 @@ const SEED_DATA = {
   tickets: [
 
 ],
-ticketsUpdated: "2026-12-10T23:35:10+00:00",
+ticketsUpdated: "2026-12-11T23:56:59+00:00",
 
   /* -- Trainings: manual list ---------------------------------------------- */
   trainings: [
@@ -107,7 +107,7 @@ ticketsUpdated: "2026-12-10T23:35:10+00:00",
    * Each row: health GREEN|AMBER|RED, chi (score), summary (one-liner),
    * cadence {last,next,prep}, and per-source arrays of {text,id,link,meta}.
    * `sources` holds a short freshness label per source. */
-  intelUpdated: "2026-12-10T23:35:10+00:00",
+  intelUpdated: "2026-12-11T23:56:59+00:00",
   intel: [
 
 ],
